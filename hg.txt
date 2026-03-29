@@ -1,0 +1,16 @@
+<iframe
+        src="https://play.vehikill.io"
+        width="700"
+        height="400"
+        scrolling="none"
+        frameborder="0"
+        marginwidth="0"
+        marginheight="0"
+        hspace="0"
+        vspace="0"
+        webkitallowfullscreen="true"
+        mozallowfullscreen="true"
+        msallowfullscreen="true"
+        allowfullscreen="true"
+        allow="fullscreen"
+    ></iframe>
